@@ -32,81 +32,53 @@ export default function LandingPage() {
       <NavbarLayoutFloatingInline
       navItems={[
         {
-          name: "Home",
-          id: "hero",
-        },
+          name: "Home",          id: "hero"},
         {
-          name: "Menu",
-          id: "pricing",
-        },
+          name: "Menu",          id: "pricing"},
         {
-          name: "Contact",
-          id: "contact",
-        },
+          name: "Contact",          id: "contact"},
       ]}
       brandName="Fahad Mint Mart"
+      button={{ text: "Order Now", href: "#pricing" }}
     />
   </div>
 
   <div id="hero" data-section="hero">
       <HeroBillboard
       background={{
-        variant: "gradient-bars",
-      }}
+        variant: "gradient-bars"}}
       title="Refresh Your Senses with Mint Mart"
       description="Serving the coolest, freshest Mint Mart Garitas and sodas in town. Taste the spark in every sip."
       buttons={[
         {
-          text: "View Menu",
-          href: "#pricing",
-        },
+          text: "View Menu",          href: "#pricing"},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/drinks-fresh-summer-drink-refreshing-summer-vibes-concept_185193-111100.jpg"
       mediaAnimation="slide-up"
       avatars={[
         {
-          src: "http://img.b2bpic.net/free-photo/young-woman-traveling-without-covid_23-2149077813.jpg",
-          alt: "Happy customer",
-        },
+          src: "http://img.b2bpic.net/free-photo/young-woman-traveling-without-covid_23-2149077813.jpg",          alt: "Happy customer"},
         {
-          src: "http://img.b2bpic.net/free-photo/couple-enjoying-drinks-restaurant_23-2149269143.jpg",
-          alt: "Satisfied patron",
-        },
+          src: "http://img.b2bpic.net/free-photo/couple-enjoying-drinks-restaurant_23-2149269143.jpg",          alt: "Satisfied patron"},
         {
-          src: "http://img.b2bpic.net/free-photo/young-woman-with-afro-haircut-yellow-t-shirt-holding-cup-coffee_273609-21601.jpg",
-          alt: "Cool drink enthusiast",
-        },
+          src: "http://img.b2bpic.net/free-photo/young-woman-with-afro-haircut-yellow-t-shirt-holding-cup-coffee_273609-21601.jpg",          alt: "Cool drink enthusiast"},
         {
-          src: "http://img.b2bpic.net/free-photo/smiley-woman-holding-coffee-cup_23-2148610248.jpg",
-          alt: "Refreshment seeker",
-        },
+          src: "http://img.b2bpic.net/free-photo/smiley-woman-holding-coffee-cup_23-2148610248.jpg",          alt: "Refreshment seeker"},
         {
-          src: "http://img.b2bpic.net/free-photo/woman-drinking-matcha-latte-healthy-iced-drink_169016-48660.jpg",
-          alt: "Regular visitor",
-        },
+          src: "http://img.b2bpic.net/free-photo/woman-drinking-matcha-latte-healthy-iced-drink_169016-48660.jpg",          alt: "Regular visitor"},
       ]}
       avatarText="Loved by 500+ happy customers"
       marqueeItems={[
         {
-          type: "text",
-          text: "Fresh Mint",
-        },
+          type: "text",          text: "Fresh Mint"},
         {
-          type: "text",
-          text: "Cold Soda",
-        },
+          type: "text",          text: "Cold Soda"},
         {
-          type: "text",
-          text: "Spicy Kick",
-        },
+          type: "text",          text: "Spicy Kick"},
         {
-          type: "text",
-          text: "Ice Slush",
-        },
+          type: "text",          text: "Ice Slush"},
         {
-          type: "text",
-          text: "Premium Taste",
-        },
+          type: "text",          text: "Premium Taste"},
       ]}
     />
   </div>
@@ -126,87 +98,51 @@ export default function LandingPage() {
       useInvertedBackground={false}
       plans={[
         {
-          id: "p1",
-          price: "170",
-          name: "Mint Mart Garita",
-          features: [
-            "Classic Mint Flavor",
-            "Refreshing",
-          ],
+          id: "p1",          price: "170",          name: "Mint Mart Garita",          features: [
+            "Classic Mint Flavor",            "Refreshing"],
           buttons: [
             {
-              text: "Order Now",
-            },
+              text: "Order Now"},
           ],
         },
         {
-          id: "p2",
-          price: "120",
-          name: "Lemon Soda",
-          features: [
-            "Tangy & Cool",
-            "Refreshing",
-          ],
+          id: "p2",          price: "120",          name: "Lemon Soda",          features: [
+            "Tangy & Cool",            "Refreshing"],
           buttons: [
             {
-              text: "Order Now",
-            },
+              text: "Order Now"},
           ],
         },
         {
-          id: "p3",
-          price: "140",
-          name: "Mirchi Soda",
-          features: [
-            "Spicy Kick",
-            "Unique Twist",
-          ],
+          id: "p3",          price: "140",          name: "Mirchi Soda",          features: [
+            "Spicy Kick",            "Unique Twist"],
           buttons: [
             {
-              text: "Order Now",
-            },
+              text: "Order Now"},
           ],
         },
         {
-          id: "p4",
-          price: "200",
-          name: "Sprite Mint Garita",
-          features: [
-            "Fizzy Sprite Base",
-            "Extra Mint",
-          ],
+          id: "p4",          price: "200",          name: "Sprite Mint Garita",          features: [
+            "Fizzy Sprite Base",            "Extra Mint"],
           buttons: [
             {
-              text: "Order Now",
-            },
+              text: "Order Now"},
           ],
         },
         {
-          id: "p5",
-          price: "150",
-          name: "Blue Berry Slush",
-          features: [
-            "Ice Cold",
-            "Sweet & Tangy",
-          ],
+          id: "p5",          price: "150",          name: "Blue Berry Slush",          features: [
+            "Ice Cold",            "Sweet & Tangy"],
           buttons: [
             {
-              text: "Order Now",
-            },
+              text: "Order Now"},
           ],
         },
         {
-          id: "p6",
-          price: "150",
-          name: "Matqa Soda",
-          features: [
-            "Traditional Soda",
-            "Chilled",
-          ],
+          id: "p6",          price: "150",          name: "Matqa Soda",          features: [
+            "Traditional Soda",            "Chilled"],
           buttons: [
             {
-              text: "Order Now",
-            },
+              text: "Order Now"},
           ],
         },
       ]}
@@ -222,45 +158,20 @@ export default function LandingPage() {
       useInvertedBackground={true}
       testimonials={[
         {
-          id: "1",
-          name: "Ali Raza",
-          handle: "@ali_raza",
-          testimonial: "The best Mint Garita in town! Always fresh.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/pleasant-looking-woman-adores-coffee-holds-takeaway-cup-smiles-pleasantly-wears-yellow-hat-striped-sweater-poses-pink-wall-enjoys-smell_273609-33508.jpg",
-        },
+          id: "1",          name: "Ali Raza",          handle: "@ali_raza",          testimonial: "The best Mint Garita in town! Always fresh.",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/pleasant-looking-woman-adores-coffee-holds-takeaway-cup-smiles-pleasantly-wears-yellow-hat-striped-sweater-poses-pink-wall-enjoys-smell_273609-33508.jpg"},
         {
-          id: "2",
-          name: "Sara Khan",
-          handle: "@sara_k",
-          testimonial: "Mirchi Soda is a game changer. Amazing taste.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-pretty-girl-talking-mobile-phone-drinking-smoothie-while-standing-table-cafe_231208-983.jpg",
-        },
+          id: "2",          name: "Sara Khan",          handle: "@sara_k",          testimonial: "Mirchi Soda is a game changer. Amazing taste.",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/young-pretty-girl-talking-mobile-phone-drinking-smoothie-while-standing-table-cafe_231208-983.jpg"},
         {
-          id: "3",
-          name: "Ahmed Noor",
-          handle: "@ahmed_n",
-          testimonial: "Very refreshing, specially on hot days.",
-          rating: 4,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-drinking-coffee-urban-cafe_158595-684.jpg",
-        },
+          id: "3",          name: "Ahmed Noor",          handle: "@ahmed_n",          testimonial: "Very refreshing, specially on hot days.",          rating: 4,
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-drinking-coffee-urban-cafe_158595-684.jpg"},
         {
-          id: "4",
-          name: "Fatima Zahra",
-          handle: "@fatima_z",
-          testimonial: "Great variety, loved the Blue Berry Slush.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-best-friends-having-cocktail_23-2148238268.jpg",
-        },
+          id: "4",          name: "Fatima Zahra",          handle: "@fatima_z",          testimonial: "Great variety, loved the Blue Berry Slush.",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-best-friends-having-cocktail_23-2148238268.jpg"},
         {
-          id: "5",
-          name: "Zaid Malik",
-          handle: "@zaid_m",
-          testimonial: "Consistent taste, wonderful service.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/man-woman-posing-together-retro-style-with-beverage_23-2149525829.jpg",
-        },
+          id: "5",          name: "Zaid Malik",          handle: "@zaid_m",          testimonial: "Consistent taste, wonderful service.",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/man-woman-posing-together-retro-style-with-beverage_23-2149525829.jpg"},
       ]}
       showRating={true}
       title="What Our Fans Say"
@@ -273,14 +184,7 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       names={[
-        "FoodPanda",
-        "Cheetay",
-        "Careem Food",
-        "Bykea",
-        "EatOye",
-        "SwiftPay",
-        "Easypaisa",
-      ]}
+        "FoodPanda",        "Cheetay",        "Careem Food",        "Bykea",        "EatOye",        "SwiftPay",        "Easypaisa"]}
       title="Trusted Delivery Partners"
       description="We deliver fresh drinks right to your doorstep via these partners."
     />
@@ -292,20 +196,11 @@ export default function LandingPage() {
       useInvertedBackground={true}
       faqs={[
         {
-          id: "f1",
-          title: "Do you offer home delivery?",
-          content: "Yes, we are available on major food delivery platforms.",
-        },
+          id: "f1",          title: "Do you offer home delivery?",          content: "Yes, we are available on major food delivery platforms."},
         {
-          id: "f2",
-          title: "How to pay via Easypaisa?",
-          content: "Send payment to Ghulam Rasool at 0311-0074083.",
-        },
+          id: "f2",          title: "How to pay via Easypaisa?",          content: "Send payment to Ghulam Rasool at 0311-0074083."},
         {
-          id: "f3",
-          title: "Are your drinks freshly made?",
-          content: "We prepare every drink on-site for optimal freshness.",
-        },
+          id: "f3",          title: "Are your drinks freshly made?",          content: "We prepare every drink on-site for optimal freshness."},
       ]}
       title="Frequently Asked Questions"
       faqsAnimation="slide-up"
@@ -321,35 +216,11 @@ export default function LandingPage() {
       title="Our Beverage Insights"
       blogs={[
         {
-          id: "b1",
-          category: "Tips",
-          title: "Health Benefits of Fresh Mint",
-          excerpt: "Why mint is the perfect summer cooler.",
-          imageSrc: "http://img.b2bpic.net/free-photo/still-life-green-plant-indoors_23-2148965608.jpg",
-          authorName: "Fahad",
-          authorAvatar: "http://img.b2bpic.net/free-photo/smiling-handsome-bearded-african-american-businessman-brown-classic-jacket-isolated-dark-background_613910-6626.jpg",
-          date: "Oct 1, 2023",
-        },
+          id: "b1",          category: "Tips",          title: "Health Benefits of Fresh Mint",          excerpt: "Why mint is the perfect summer cooler.",          imageSrc: "http://img.b2bpic.net/free-photo/still-life-green-plant-indoors_23-2148965608.jpg",          authorName: "Fahad",          authorAvatar: "http://img.b2bpic.net/free-photo/smiling-handsome-bearded-african-american-businessman-brown-classic-jacket-isolated-dark-background_613910-6626.jpg",          date: "Oct 1, 2023"},
         {
-          id: "b2",
-          category: "Recipes",
-          title: "The Art of Soda Mixing",
-          excerpt: "How we create our signature Mirchi Soda.",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-melon-kombucha-glass_23-2149704023.jpg",
-          authorName: "Fahad",
-          authorAvatar: "http://img.b2bpic.net/free-photo/confident-successful-middle-aged-business-leader_1262-4872.jpg",
-          date: "Oct 5, 2023",
-        },
+          id: "b2",          category: "Recipes",          title: "The Art of Soda Mixing",          excerpt: "How we create our signature Mirchi Soda.",          imageSrc: "http://img.b2bpic.net/free-photo/delicious-melon-kombucha-glass_23-2149704023.jpg",          authorName: "Fahad",          authorAvatar: "http://img.b2bpic.net/free-photo/confident-successful-middle-aged-business-leader_1262-4872.jpg",          date: "Oct 5, 2023"},
         {
-          id: "b3",
-          category: "News",
-          title: "New Summer Menu 2024",
-          excerpt: "Introducing our latest slush variants.",
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-drink-bananas-arrangement_23-2148922336.jpg",
-          authorName: "Fahad",
-          authorAvatar: "http://img.b2bpic.net/free-photo/medium-shot-smiley-woman-with-drink_23-2149061558.jpg",
-          date: "Oct 10, 2023",
-        },
+          id: "b3",          category: "News",          title: "New Summer Menu 2024",          excerpt: "Introducing our latest slush variants.",          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-drink-bananas-arrangement_23-2148922336.jpg",          authorName: "Fahad",          authorAvatar: "http://img.b2bpic.net/free-photo/medium-shot-smiley-woman-with-drink_23-2149061558.jpg",          date: "Oct 10, 2023"},
       ]}
       description="Tips, recipes, and news from behind the counter."
     />
@@ -359,8 +230,7 @@ export default function LandingPage() {
       <ContactSplit
       useInvertedBackground={true}
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       tag="Contact"
       title="Visit or Pay Us"
       description="Easypaisa: Ghulam Rasool - 0311-0074083. Reach out for bulk orders or queries."
@@ -375,25 +245,17 @@ export default function LandingPage() {
         {
           items: [
             {
-              label: "Menu",
-              href: "#pricing",
-            },
+              label: "Menu",              href: "#pricing"},
             {
-              label: "Contact",
-              href: "#contact",
-            },
+              label: "Contact",              href: "#contact"},
           ],
         },
         {
           items: [
             {
-              label: "Easypaisa",
-              href: "#",
-            },
+              label: "Easypaisa",              href: "#"},
             {
-              label: "Privacy Policy",
-              href: "#",
-            },
+              label: "Privacy Policy",              href: "#"},
           ],
         },
       ]}
