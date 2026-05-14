@@ -198,7 +198,7 @@ export default function LandingPage() {
         {
           id: "f1",          title: "Do you offer home delivery?",          content: "Yes, we are available on major food delivery platforms."},
         {
-          id: "f2",          title: "How to pay via Easypaisa?",          content: "Send payment to Ghulam Rasool at 0311-0074083."},
+          id: "f2",          title: "How to pay via Easypaisa?",          content: "Send payment to Ghulam Rasool at account number: 0311-0074083."},
         {
           id: "f3",          title: "Are your drinks freshly made?",          content: "We prepare every drink on-site for optimal freshness."},
       ]}
@@ -253,7 +253,7 @@ export default function LandingPage() {
         {
           items: [
             {
-              label: "Easypaisa",              href: "#"},
+              label: "Easypaisa: 0311-0074083",              href: "#"},
             {
               label: "Privacy Policy",              href: "#"},
           ],
