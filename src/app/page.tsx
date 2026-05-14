@@ -39,7 +39,7 @@ export default function LandingPage() {
           name: "Contact",          id: "contact"},
       ]}
       brandName="Fahad Mint Mart"
-      button={{ text: "Order Now", href: "#pricing" }}
+      button={{ text: "Order Now", href: "https://wa.me/923110074083" }}
     />
   </div>
 
@@ -102,7 +102,7 @@ export default function LandingPage() {
             "Classic Mint Flavor",            "Refreshing"],
           buttons: [
             {
-              text: "Order Now"},
+              text: "Order Now", href: "https://wa.me/923110074083"},
           ],
         },
         {
@@ -110,7 +110,7 @@ export default function LandingPage() {
             "Tangy & Cool",            "Refreshing"],
           buttons: [
             {
-              text: "Order Now"},
+              text: "Order Now", href: "https://wa.me/923110074083"},
           ],
         },
         {
@@ -118,7 +118,7 @@ export default function LandingPage() {
             "Spicy Kick",            "Unique Twist"],
           buttons: [
             {
-              text: "Order Now"},
+              text: "Order Now", href: "https://wa.me/923110074083"},
           ],
         },
         {
@@ -126,7 +126,7 @@ export default function LandingPage() {
             "Fizzy Sprite Base",            "Extra Mint"],
           buttons: [
             {
-              text: "Order Now"},
+              text: "Order Now", href: "https://wa.me/923110074083"},
           ],
         },
         {
@@ -134,7 +134,7 @@ export default function LandingPage() {
             "Ice Cold",            "Sweet & Tangy"],
           buttons: [
             {
-              text: "Order Now"},
+              text: "Order Now", href: "https://wa.me/923110074083"},
           ],
         },
         {
@@ -142,7 +142,7 @@ export default function LandingPage() {
             "Traditional Soda",            "Chilled"],
           buttons: [
             {
-              text: "Order Now"},
+              text: "Order Now", href: "https://wa.me/923110074083"},
           ],
         },
       ]}
@@ -253,7 +253,7 @@ export default function LandingPage() {
         {
           items: [
             {
-              label: "Easypaisa: 0311-0074083",              href: "#"},
+              label: "Chat on WhatsApp",              href: "https://wa.me/923110074083"},
             {
               label: "Privacy Policy",              href: "#"},
           ],
